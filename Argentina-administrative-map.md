@@ -1,4 +1,3 @@
-# Argentina administrative map
 
 This folder contains data from **[Argentina (ARG) Administrative Boundary Common Operational Database (COD-AB)]** (https://data.humdata.org/dataset/cod-ab-arg)
 
