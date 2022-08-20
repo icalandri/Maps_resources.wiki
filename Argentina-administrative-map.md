@@ -1,13 +1,15 @@
 
 This folder contains data from [Argentina (ARG) Administrative Boundary Common Operational Database (COD-AB)](https://data.humdata.org/dataset/cod-ab-arg)
-![OCHA logo](https://data.humdata.org/image/2021-12-10-090823.621146UNOCHA_logo_horizontal_blue_RGB.png =20x20)
 
+<img src="https://data.humdata.org/image/2021-12-10-090823.621146UNOCHA_logo_horizontal_blue_RGB.png"  width=30% height=30%>
 
-Source:
+**Source**:
 Instituto Geografico Nacional and UNHCR
-Data vintage:
+
+**Data vintage**:
 2017
-Most recent update:
+
+**Most recent update**:
 4 May 2020
 
 
